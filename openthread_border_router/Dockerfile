@@ -172,8 +172,8 @@ RUN \
 FROM ${BUILD_FROM}
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
+ARG AIOSPINEL_VERSION
 ARG SERIALX_VERSION
-ARG UNIVERSAL_SILABS_FLASHER_VERSION
 
 # Install runtime dependencies
 RUN \
@@ -193,7 +193,7 @@ RUN \
        libprotobuf-lite32 \
        libjsoncpp26 \
     && pip install --break-system-packages --no-cache-dir \
-       universal-silabs-flasher==${UNIVERSAL_SILABS_FLASHER_VERSION} \
+       aiospinel==${AIOSPINEL_VERSION} \
        serialx==${SERIALX_VERSION} \
     && rm -rf /var/lib/apt/lists/*
 
@@ -208,4 +208,5 @@ COPY --from=otbr-stable-builder /opt/otbr-stable /opt/otbr-stable
 COPY rootfs /
 
 ENV \
+    LOG_FORMAT="{LEVEL}: {MESSAGE}" \
     S6_STAGE2_HOOK=/etc/s6-overlay/scripts/enable-check.sh

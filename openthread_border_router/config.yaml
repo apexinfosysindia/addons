@@ -1,5 +1,5 @@
 ---
-version: 3.4.0
+version: 3.5.0
 breaking_versions: [3.0.0]
 slug: openthread_border_router
 image: registry.apexinfosys.in/apexos/{arch}-addon-openthread_border_router
@@ -22,6 +22,7 @@ privileged:
 devices:
   - /dev/net/tun
 init: false
+log_format: timestamp
 options:
   device: null
   baudrate: "460800"
