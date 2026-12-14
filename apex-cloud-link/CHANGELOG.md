@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.8
+
+- Rebuilt on ApexOS app base 21.0.11 (Alpine 3.24, s6-overlay 3.2.3.2).
+  The s6 user bundle moves to `user-bundles.d`, which that s6-overlay
+  reads without a deprecation warning. No functional change.
+
 ## 1.5.7
 
 - Log messages now say "app" instead of "addon", matching the rest of ApexOS.
