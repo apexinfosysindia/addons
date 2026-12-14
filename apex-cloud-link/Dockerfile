@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/apexinfosysindia/addon-base:19.0.0
+ARG BUILD_FROM=ghcr.io/apexinfosysindia/addon-base:21.0.11
 FROM ${BUILD_FROM}
 
 # Add env

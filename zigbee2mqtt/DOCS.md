@@ -91,7 +91,8 @@ If you are interested in adding support for new devices to Zigbee2MQTT see [How 
 ## Notes
 
 - Depending on your configuration, the MQTT server config may need to include the port, typically `1883` or `8883` for SSL communications. For example, `mqtt://core-mosquitto:1883` for the ApexOS Mosquitto app.
-- To find out which serial ports you have exposed go to **Settings → System → Hardware**
+- To find out which serial ports you have exposed go to **Settings → System → Hardware → ⋮ → System hardware** and type the device name in the search bar.
+- The ApexOS `/ssl` directory is mounted read-only, so certificates kept there (for example by a certificate app) can be referenced both in the MQTT configuration (`key: /ssl/privkey.pem`, `cert: /ssl/fullchain.pem`) and in the frontend settings (`ssl_key` / `ssl_cert`). Because it is read-only, renewals made by the managing app are picked up without copying files.
 
 ## Socat
 

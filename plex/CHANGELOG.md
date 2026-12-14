@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.1.4
+
+- Update to upstream 4.1.4: Plex Media Server 1.43.6.11212.
+- The s6 user bundle moves to `user-bundles.d`, so the app now builds from
+  the ApexOS Debian base `trixie-2026.11.0` (s6-overlay 3.2.3.2).
+
 ## 4.1.0
 
 - Initial ApexOS port of the Plex Media Server add-on (upstream 4.1.0,

@@ -1,9 +1,9 @@
 ---
-version: 6.1.2
+version: 7.2.0
 slug: vscode
 image: registry.apexinfosys.in/apexos/{arch}-addon-vscode
 name: Studio Code Server
-description: Fully featured Visual Studio Code (VSCode) experience integrated in the ApexOS frontend.
+description: Fully featured Visual Studio Code (VSCode) experience integrated in the ApexOS frontend
 url: https://github.com/apexinfosysindia/addons/tree/main/vscode
 ingress: true
 ingress_port: 1337
@@ -18,10 +18,12 @@ uart: true
 apexos_api: true
 apexos_role: manager
 map:
-  - type: addons
+  - type: local_apps
     read_only: false
-  - type: all_addon_configs
+    path: /addons
+  - type: all_app_configs
     read_only: false
+    path: /addon_configs
   - type: backup
     read_only: false
   - type: apexos_config

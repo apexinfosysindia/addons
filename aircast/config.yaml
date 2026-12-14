@@ -1,5 +1,5 @@
 ---
-version: 5.1.1
+version: 5.2.3
 slug: aircast
 image: registry.apexinfosys.in/apexos/{arch}-addon-aircast
 name: AirCast
@@ -12,7 +12,7 @@ apexos_api: true
 host_network: true
 init: false
 map:
-  - addon_config:rw
+  - app_config:rw
   - apexos_config:rw
 options:
   latency_rtp: 0

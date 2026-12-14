@@ -1,5 +1,13 @@
 # Changelog
 
+## 12.11.0.2
+
+- Log timestamps now come from the Supervisor (`log_format: timestamp`),
+  as upstream 12.11.0 does: app scripts log level and message only, and
+  wsdd uses its short log format.
+- Still upstream 12.11.0 and Samba 4.23.8; our rebuild takes the next
+  fourth number.
+
 ## 12.11.0.1
 
 ApexOS rebuild of upstream 12.11.0. Our rebuilds of an unchanged upstream

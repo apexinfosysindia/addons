@@ -1,5 +1,5 @@
 ---
-version: 3.5.3
+version: 3.9.0
 slug: whisper
 image: registry.apexinfosys.in/apexos/{arch}-addon-whisper
 name: Whisper
@@ -12,7 +12,9 @@ init: false
 discovery:
   - wyoming
 backup_exclude:
+  - "blobs"
   - "models*"
+  - "sherpa-onnx*"
 map:
   - app_config:rw
 options:
