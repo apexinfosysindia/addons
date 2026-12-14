@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.19.0
+
+- Update to upstream 0.19.0: new `access_token` option to log in to a
+  Spotify account with a token; librespot keeps its credentials in
+  `/data/system-cache`. Clear the option and restart to drop them.
+
 ## 0.18.0
 
 - Initial ApexOS port of the Spotify Connect add-on (upstream 0.18.0,
