@@ -35,7 +35,7 @@ RUN \
         "wyoming-faster-whisper[sherpa] @ https://github.com/rhasspy/wyoming-faster-whisper/archive/refs/tags/v${WYOMING_WHISPER_VERSION}.tar.gz" \
         "transformers==${TRANSFORMERS_VERSION}" \
         "onnx-asr[cpu,hub]==${ONNX_ASR_VERSION}" \
-        "funasr==${FUNASR_VERSION}" \
+        "funasr[knf]==${FUNASR_VERSION}" \
         "onnxruntime==${ONNXRUNTIME_VERSION}" \
         "faster-whisper==${FASTER_WHISPER_VERSION}" \
         "ctranslate2==${CTRANSLATE2_VERSION}" \
@@ -44,7 +44,6 @@ RUN \
     && .venv/bin/pip3 install --no-cache-dir \
         --index-url 'https://download.pytorch.org/whl/cpu' \
         "torch==${TORCH_VERSION}" \
-        "torchaudio==${TORCH_VERSION}" \
     \
     && apt-get purge -y --auto-remove \
         build-essential \
