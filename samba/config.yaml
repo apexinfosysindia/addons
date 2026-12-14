@@ -1,5 +1,5 @@
 ---
-version: 12.11.0.1
+version: 12.11.0.2
 slug: samba
 name: Samba share
 description: Expose ApexOS folders with SMB/CIFS
@@ -11,6 +11,7 @@ apexos_api: true
 host_network: true
 image: registry.apexinfosys.in/apexos/{arch}-addon-samba
 init: false
+log_format: timestamp
 map:
   - local_apps:rw
   - all_app_configs:rw
