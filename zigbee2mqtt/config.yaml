@@ -1,5 +1,5 @@
 ---
-version: 2.12.1-2
+version: 2.14.4.1
 slug: zigbee2mqtt
 image: registry.apexinfosys.in/apexos/{arch}-addon-zigbee2mqtt
 name: Zigbee2MQTT
@@ -27,9 +27,11 @@ map:
   - type: apexos_config
     read_only: false
     path: /config
-  - type: addon_config
+  - type: app_config
     read_only: false
     path: /addon_config
+  - type: ssl
+    read_only: true
 ports:
   8485/tcp: 8485
   8099/tcp: null

@@ -2,7 +2,6 @@ ARG BUILD_FROM
 FROM $BUILD_FROM as base
 
 ENV LANG C.UTF-8
-ARG BUILD_VERSION
 
 RUN apk add --no-cache socat tini nodejs eudev && \
     # Validation to confirm that curl is installed in the base image.
@@ -11,16 +10,20 @@ RUN apk add --no-cache socat tini nodejs eudev && \
 # Dependencies and build
 FROM base as dependencies_and_build
 
+# Zigbee2MQTT release this app bundles. Our rebuilds number the app
+# <release>.N (a -N suffix sorts older), so the release is pinned here.
+ARG ZIGBEE2MQTT_VERSION="2.14.4"
+
 # Zigbee2MQTT itself is genuinely third-party software; it is fetched from the
 # upstream Koenkk/zigbee2mqtt release tarball matching this add-on version.
 RUN apk add --no-cache --virtual .buildtools npm make gcc g++ linux-headers udev git python3 && \
-    echo "Installing Zigbee2MQTT version ${BUILD_VERSION%-*}" && \
+    echo "Installing Zigbee2MQTT version ${ZIGBEE2MQTT_VERSION}" && \
     curl -sL -o "/app.tar.gz" \
-    "https://github.com/Koenkk/zigbee2mqtt/archive/${BUILD_VERSION%-*}.tar.gz" && \
+    "https://github.com/Koenkk/zigbee2mqtt/archive/${ZIGBEE2MQTT_VERSION}.tar.gz" && \
     tar xzvf "/app.tar.gz"  && rm "/app.tar.gz" && \
-    mv -v "zigbee2mqtt-${BUILD_VERSION%-*}" app && \
+    mv -v "zigbee2mqtt-${ZIGBEE2MQTT_VERSION}" app && \
     mkdir /app/dist && \
-    jq -n --arg commit ${BUILD_VERSION%-*} '$commit' > /app/dist/.hash && \
+    jq -n --arg commit ${ZIGBEE2MQTT_VERSION} '$commit' > /app/dist/.hash && \
     echo "Installed Zigbee2MQTT @ version $(cat /app/dist/.hash)" && \
     cd /app && \
     npm install -g $(jq -r '.packageManager' package.json) && \

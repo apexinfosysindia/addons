@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.14.4.1
+
+- Update to upstream 2.14.4-1: Zigbee2MQTT 2.14.4 (2.13.0 through 2.14.4).
+- The ApexOS `/ssl` directory is mounted read-only, so certificates kept
+  there can be used for MQTT TLS and the frontend.
+- Map the app's own configuration folder with the `app_config` name
+  instead of the deprecated `addon_config` (same folder and path).
+- Our rebuilds now take a fourth number (`2.14.4.1`) instead of a `-N`
+  suffix, which sorts as older; the bundled Zigbee2MQTT release is pinned
+  in the Dockerfile.
+
 ## 2.12.1-2
 
 - Debrand user-visible upstream-core strings at image build time
