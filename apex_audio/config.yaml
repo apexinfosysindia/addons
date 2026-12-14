@@ -1,0 +1,44 @@
+---
+version: 2.10.16-apexos.1
+slug: apex_audio
+name: Apex Audio
+description: >-
+  The ApexOS music system: your music library and streaming services on every
+  speaker in the home.
+url: https://github.com/apexinfosysindia/addons/tree/main/apex_audio
+arch:
+  - aarch64
+  - amd64
+image: registry.apexinfosys.in/apexos/{arch}-addon-apex_audio
+init: false
+startup: application
+boot: auto
+host_network: true
+audio: true
+ingress: true
+ingress_port: 8094
+ingress_stream: true
+panel_icon: mdi:speaker-multiple
+panel_title: Apex Audio
+# apexos_api = Supervisor API (discovery announce, add-on detection);
+# apexos_core_api = core API (the ApexOS player and plugin providers).
+apexos_api: true
+apexos_core_api: true
+discovery:
+  - apex_audio
+map:
+  - type: media
+    read_only: false
+  - type: share
+    read_only: false
+  - type: app_config
+    read_only: false
+backup_exclude:
+  - "*/.cache/*"
+  - "*.log*"
+options:
+  log_level: info
+  safe_mode: false
+schema:
+  log_level: list(critical|error|warning|info|debug|verbose)
+  safe_mode: bool

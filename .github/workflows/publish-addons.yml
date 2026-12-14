@@ -161,6 +161,7 @@ jobs:
         addon:
           - aircast
           - apex-cloud-link
+          - apex_audio
           - autossh
           - cec_scan
           - configurator
@@ -338,9 +339,15 @@ jobs:
           BUILD_ARGS: ${{ steps.meta.outputs.build_args }}
           VERSION: ${{ steps.meta.outputs.version }}
           SLUG: ${{ steps.meta.outputs.slug }}
+          # Our provider keys for the built-in Apex Audio app, as a JSON object;
+          # a build secret, so it never lands in git or the build log
+          APEX_AUDIO_APP_VARS: ${{ secrets.APEX_AUDIO_APP_VARS }}
         run: |
           extra=()
           for a in $BUILD_ARGS; do extra+=(--build-arg "$a"); done
+          if [ "$ADDON" = "apex_audio" ] && [ -n "$APEX_AUDIO_APP_VARS" ]; then
+            extra+=(--secret "id=apex_audio_app_vars,env=APEX_AUDIO_APP_VARS")
+          fi
           docker buildx build --load "$ADDON" \
             --build-arg "BUILD_FROM=$BUILD_FROM" \
             --build-arg "BUILD_ARCH=$ARCH" \

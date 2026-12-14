@@ -1,0 +1,10 @@
+---
+configuration:
+  log_level:
+    name: Log level
+    description: How much the Apex Audio server writes to its log.
+  safe_mode:
+    name: Safe mode
+    description: >-
+      Start with only the core of Apex Audio and no providers, to recover from
+      a provider that keeps the server from starting.
