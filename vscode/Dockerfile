@@ -67,7 +67,7 @@ RUN \
     && ln -s /usr/local/lib/code-server/bin/code-server /usr/local/bin/code-server \
     \
     && mkdir -p /root/.code-server/extensions \
-    # ApexOS Config Helper installs from the org release asset, not the
+    # Lareton Config Helper installs from the org release asset, not the
     # marketplace (own fork; the loop below skips its line)
     && curl -fJL --retry 5 -o /tmp/apexos.apexos-config-helper-2.2.3.vsix \
         "https://github.com/apexinfosysindia/config-helper/releases/download/v2.2.3-apexos.1/apexos-config-helper-2.2.3.vsix" \

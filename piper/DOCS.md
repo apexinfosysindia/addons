@@ -1,20 +1,20 @@
-# ApexOS App: Piper
+# Lareton App: Piper
 
 ## Installation
 
 Follow these steps to get the app (formerly known as add-on) installed on your system:
 
-1. In ApexOS, go to **Settings** > **Apps** > **Install app**.
+1. In Lareton, go to **Settings** > **Apps** > **Install app**.
 2. Find the "Piper" app and click it.
 3. Click on the "INSTALL" button.
 
 ## How to use
 
 After this app is installed and running, it will be automatically discovered
-by the Wyoming integration in ApexOS. To finish the setup, open
-[the Wyoming setup shortcut](https://my.apexinfosys.in/redirect/config_flow_start/?domain=wyoming).
+by the Wyoming integration in Lareton. To finish the setup, open
+[the Wyoming setup shortcut](https://my.lareton.com/redirect/config_flow_start/?domain=wyoming).
 
-Alternatively, you can install the Wyoming integration manually: in ApexOS, go
+Alternatively, you can install the Wyoming integration manually: in Lareton, go
 to **Settings** > **Devices & services** > **Add integration** and choose
 "Wyoming Protocol".
 
@@ -33,7 +33,7 @@ The text-to-speech engine to use.
 
 OmniVoice is not part of the app image. Selecting it downloads it, along with a
 model of several GB, the first time the app starts, so it can take a long time
-before the app becomes available in ApexOS. Later starts reuse the
+before the app becomes available in Lareton. Later starts reuse the
 download.
 
 The two backends have separate voices. Switching backends changes the list of
@@ -48,7 +48,7 @@ on downloads it the first time the app starts (around 350 MB for Japanese,
 390 MB for Thai), so that start takes noticeably longer than usual. Later starts
 reuse the download.
 
-While an option is off, its voices are not offered to ApexOS at all, so
+While an option is off, its voices are not offered to Lareton at all, so
 they will not appear in the Wyoming integration's voice list. Reload that
 integration after turning one on. If the app's own `voice` option is set to a
 Japanese or Thai voice without its option turned on, the app stops at startup
@@ -103,7 +103,7 @@ Adds the given number of seconds of silence after every sentence.
 
 ### Option: `update_voices`
 
-Download the list of new voices automatically every time the app starts. You must also reload the Wyoming integration for Piper in ApexOS to see new voices.
+Download the list of new voices automatically every time the app starts. You must also reload the Wyoming integration for Piper in Lareton to see new voices.
 
 ### Option: `debug_logging`
 
@@ -113,7 +113,7 @@ Print DEBUG level messages to the app's log.
 
 The app has a small web interface for managing voices, reachable with the "Open
 Web UI" button on the app page. It is served through ingress, so
-using it means going through ApexOS and being an administrator. Its port
+using it means going through Lareton and being an administrator. Its port
 is not published, and it only answers the ingress proxy — other
 apps on the same machine are refused.
 
@@ -124,7 +124,7 @@ It has two sections:
 - **OmniVoice** — upload a reference recording (a WAV file) and its transcript
   to create a cloning voice.
 
-The app picks up added and removed voices on its own, but ApexOS caches
+The app picks up added and removed voices on its own, but Lareton caches
 the voice list, so **reload the Wyoming integration for Piper** for a new voice
 to show up there.
 
@@ -168,6 +168,6 @@ since it is several GB and is re-downloaded when needed.
 
 ## Support
 
-Got questions or found a bug? Reach the ApexOS team at
-[support@apexinfosys.in](mailto:support@apexinfosys.in) or open an issue on
+Got questions or found a bug? Reach the Lareton team at
+[support@lareton.com](mailto:support@lareton.com) or open an issue on
 [GitHub](https://github.com/apexinfosysindia/addons/issues).

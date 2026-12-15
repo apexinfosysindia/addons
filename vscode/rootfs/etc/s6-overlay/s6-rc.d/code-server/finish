@@ -1,7 +1,7 @@
 #!/command/with-contenv bashio
 # shellcheck shell=bash
 # ==============================================================================
-# ApexOS Add-on: Studio Code Server
+# Lareton Add-on: Studio Code Server
 # Take down the S6 supervision tree when the code server fails
 # ==============================================================================
 declare exit_code_container

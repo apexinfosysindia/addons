@@ -45,7 +45,7 @@ COPY --from=dependencies_and_build /app/node_modules ./node_modules
 COPY --from=dependencies_and_build /app/dist ./dist
 COPY --from=dependencies_and_build /app/package.json /app/LICENSE /app/index.js ./
 
-# ApexOS display-string transform: rewrites user-visible upstream-brand strings
+# Lareton display-string transform: rewrites user-visible upstream-brand strings
 # in the built backend (log/error strings, settings-schema titles/descriptions
 # that drive the frontend settings UI) and in the served frontend bundles
 # (incl. regenerating the precompressed .br variants). Wire protocol is not

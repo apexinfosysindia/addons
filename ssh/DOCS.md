@@ -1,24 +1,24 @@
-# ApexOS App: Terminal & SSH
+# Lareton App: Terminal & SSH
 
 ## Installation
 
 Follow these steps to get the app (formerly known as add-on) installed on your system:
 
-1. In ApexOS, go to **Settings** > **Apps** > **Install app**.
+1. In Lareton, go to **Settings** > **Apps** > **Install app**.
 2. Select **Terminal & SSH**.
 3. Select **Install**.
 
 ## How to use
 
-This app adds two main features to your ApexOS installation:
+This app adds two main features to your Lareton installation:
 
 - a web terminal that you can use from your browser, and
 - enable connecting to your system using an SSH client.
 
-Regardless of how you connect (using the web terminal or using an SSH client), you end up in this app's container. The ApexOS configuration
+Regardless of how you connect (using the web terminal or using an SSH client), you end up in this app's container. The Lareton configuration
 directory is located on the path `/config`.
 
-This app comes bundled with the ApexOS CLI. Try it out using:
+This app comes bundled with the Lareton CLI. Try it out using:
 
 ```bash
 apex help
@@ -45,9 +45,9 @@ The web terminal has screen reader support turned on. Screen readers read the te
 Remote SSH access from the network is disabled by default (See Network below). To connect using an SSH client, such as PuTTY or Linux terminal, you need to supply additional configuration for this app. To enable SSH connectivity, you need to:
 
 - Provide authentication credentials - a password or SSH key(s)
-- Specify which TCP port to bind to, on the ApexOS host
+- Specify which TCP port to bind to, on the Lareton host
 
-You can then connect to the port specified, using the username `root`. Please note that enabling the SSH Server potentially makes your ApexOS system less secure, as it might enable anyone on the internet to try to access your system. The security of your system also depends on your network set up, router settings, use of firewalls, etc. As a general recommendation, you should not activate this part of the app unless you understand the ramifications.
+You can then connect to the port specified, using the username `root`. Please note that enabling the SSH Server potentially makes your Lareton system less secure, as it might enable anyone on the internet to try to access your system. The security of your system also depends on your network set up, router settings, use of firewalls, etc. As a general recommendation, you should not activate this part of the app unless you understand the ramifications.
 
 If you enable connecting to the SSH Server using an SSH client, you are strongly recommended to use private/public keys to log in. As long as you keep the private part of your key safe, this makes your system much harder to break into. Using passwords is, therefore, generally considered a less secure mechanism. To generate private/public SSH keys, follow the [instructions for Windows][keygen-windows] and [these for other platforms][keygen].
 
@@ -94,19 +94,19 @@ Specifies whether TCP port forwarding (-L -R etc.) is permitted or not.
 
 ## Network
 
-This section is only relevant if you want to connect to ApexOS using an SSH client, such as PuTTY or Linux terminal. To enable SSH remote access from the Network, specify the desired SSH TCP server port in the Network configuration input box. The number you enter will be used to map that port from the host into the running **Terminal & SSH** app. The standard port used for the SSH protocol is `22`.
+This section is only relevant if you want to connect to Lareton using an SSH client, such as PuTTY or Linux terminal. To enable SSH remote access from the Network, specify the desired SSH TCP server port in the Network configuration input box. The number you enter will be used to map that port from the host into the running **Terminal & SSH** app. The standard port used for the SSH protocol is `22`.
 
 Remote SSH access can be disabled again, by clearing the input box, saving the configuration and restarting the app.
 
 ## Known issues and limitations
 
 - This app will not enable you to install packages or do anything as root.
-  This is not working with ApexOS.
+  This is not working with Lareton.
 
 ## Support
 
-Got questions or found a bug? Reach the ApexOS team at
-[support@apexinfosys.in](mailto:support@apexinfosys.in) or open an issue on
+Got questions or found a bug? Reach the Lareton team at
+[support@lareton.com](mailto:support@lareton.com) or open an issue on
 [GitHub][issue].
 
 [issue]: https://github.com/apexinfosysindia/addons/issues

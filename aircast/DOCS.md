@@ -1,4 +1,4 @@
-# ApexOS App: AirCast
+# Lareton App: AirCast
 
 Apple devices use AirPlay to send audio to other devices, but this is not
 compatible with Google's Chromecast. This app tries to solve this
@@ -14,7 +14,7 @@ The AirCast app is based on the excellent [AirConnect][airconnect] project.
 
 Follow these steps to get the app (formerly known as add-on) installed on your system:
 
-1. In ApexOS, go to **Settings** > **Apps** > **Install app**.
+1. In Lareton, go to **Settings** > **Apps** > **Install app**.
 2. Find the "AirCast" app and click it.
 3. Click on the "INSTALL" button.
 4. Start the "AirCast" app.
@@ -163,8 +163,8 @@ separately. Every time it finds a new device, it will be added to that file.
 
 ## Support
 
-Got questions or found a bug? Reach the ApexOS team at
-[support@apexinfosys.in](mailto:support@apexinfosys.in) or open an issue on
+Got questions or found a bug? Reach the Lareton team at
+[support@lareton.com](mailto:support@lareton.com) or open an issue on
 [GitHub](https://github.com/apexinfosysindia/addons/issues).
 
 [airconnect]: https://github.com/philippe44/AirConnect

@@ -38,7 +38,7 @@ fi
 
 # Check if IPv6 forwarding is enabled
 if [ "$(cat /proc/sys/net/ipv6/conf/all/forwarding)" != "1" ]; then
-    bashio::log.warning "IPv6 routing/forwarding is not enabled! Make sure the ApexOS host has IPv6 forwarding enabled."
+    bashio::log.warning "IPv6 routing/forwarding is not enabled! Make sure the Lareton host has IPv6 forwarding enabled."
 fi
 
 device=$(bashio::config 'device')

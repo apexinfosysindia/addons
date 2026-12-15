@@ -84,7 +84,7 @@ else
     # Japanese and Thai need a phonemizer that is only installed when its
     # option is on. Checked here so the failure names the option, instead of
     # surfacing as silence the first time something is spoken. Only the default
-    # voice can be checked -- ApexOS may request any voice at runtime.
+    # voice can be checked -- Lareton may request any voice at runtime.
     voice="$(bashio::config 'voice')"
     case "${voice}" in
         ja_*|ja-*)

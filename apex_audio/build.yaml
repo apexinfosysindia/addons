@@ -1,5 +1,5 @@
 ---
-# The Apex Audio server image, built by apex-audio-server CI from its
+# The Lareton Audio server image, built by apex-audio-server CI from its
 # Dockerfile (which builds FROM apex-audio-base).
 build_from:
   aarch64: registry.apexinfosys.in/apexos/apex-audio-server:2.10.16-apexos.2

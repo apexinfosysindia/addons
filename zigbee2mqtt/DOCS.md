@@ -1,10 +1,10 @@
-# ApexOS App: Zigbee2MQTT
+# Lareton App: Zigbee2MQTT
 
 ## Installation
 
 Follow these steps to get the app (formerly known as add-on) installed on your system:
 
-1. In ApexOS, go to **Settings** > **Apps** > **Install app**.
+1. In Lareton, go to **Settings** > **Apps** > **Install app**.
 2. Find the "Zigbee2MQTT" app and click it.
 3. Click on the "INSTALL" button.
 
@@ -64,10 +64,10 @@ Configuration required to startup Zigbee2MQTT is available from the app configur
 ### MQTT device discovery
 
 The app pins Zigbee2MQTT's discovery topic to `apexos` (and its status topic to
-`apexos/status`), which is the default MQTT discovery prefix used by ApexOS.
+`apexos/status`), which is the default MQTT discovery prefix used by Lareton.
 These values are set by the app at startup and cannot be overridden from
 Zigbee2MQTT's own `configuration.yaml`. If you changed the discovery prefix of
-the MQTT integration in ApexOS, contact support.
+the MQTT integration in Lareton, contact support.
 
 ## Configuration backup
 
@@ -90,9 +90,9 @@ If you are interested in adding support for new devices to Zigbee2MQTT see [How 
 
 ## Notes
 
-- Depending on your configuration, the MQTT server config may need to include the port, typically `1883` or `8883` for SSL communications. For example, `mqtt://core-mosquitto:1883` for the ApexOS Mosquitto app.
+- Depending on your configuration, the MQTT server config may need to include the port, typically `1883` or `8883` for SSL communications. For example, `mqtt://core-mosquitto:1883` for the Lareton Mosquitto app.
 - To find out which serial ports you have exposed go to **Settings → System → Hardware → ⋮ → System hardware** and type the device name in the search bar.
-- The ApexOS `/ssl` directory is mounted read-only, so certificates kept there (for example by a certificate app) can be referenced both in the MQTT configuration (`key: /ssl/privkey.pem`, `cert: /ssl/fullchain.pem`) and in the frontend settings (`ssl_key` / `ssl_cert`). Because it is read-only, renewals made by the managing app are picked up without copying files.
+- The Lareton `/ssl` directory is mounted read-only, so certificates kept there (for example by a certificate app) can be referenced both in the MQTT configuration (`key: /ssl/privkey.pem`, `cert: /ssl/fullchain.pem`) and in the frontend settings (`ssl_key` / `ssl_cert`). Because it is read-only, renewals made by the managing app are picked up without copying files.
 
 ## Socat
 
@@ -112,6 +112,6 @@ You can configure the socat module within the socat section using the following 
 
 ## Support
 
-Got questions or found a bug? Reach the ApexOS team at
-[support@apexinfosys.in](mailto:support@apexinfosys.in) or open an issue on
+Got questions or found a bug? Reach the Lareton team at
+[support@lareton.com](mailto:support@lareton.com) or open an issue on
 [GitHub](https://github.com/apexinfosysindia/addons/issues).

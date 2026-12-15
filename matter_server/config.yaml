@@ -4,7 +4,7 @@ breaking_versions: [9.0.0]
 slug: matter_server
 image: registry.apexinfosys.in/apexos/{arch}-addon-matter_server
 name: Matter Server
-description: Matter WebSocket Server for ApexOS Matter support.
+description: Matter WebSocket Server for Lareton Matter support.
 url: https://github.com/apexinfosysindia/addons/tree/main/matter_server
 arch:
   - aarch64

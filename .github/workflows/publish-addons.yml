@@ -1,8 +1,8 @@
 # =============================================================================
-# ApexOS add-on prebuilds — publish-addons (DRAFT, task #53 step 7).
+# Lareton add-on prebuilds — publish-addons (DRAFT, task #53 step 7).
 #
 # Builds every locally-buildable add-on in this repository and pushes
-# PREBUILT images to the ApexOS registry:
+# PREBUILT images to the Lareton registry:
 #
 #   registry.apexinfosys.in/apexos/{arch}-addon-<slug>:<version>
 #
@@ -339,7 +339,7 @@ jobs:
           BUILD_ARGS: ${{ steps.meta.outputs.build_args }}
           VERSION: ${{ steps.meta.outputs.version }}
           SLUG: ${{ steps.meta.outputs.slug }}
-          # Our provider keys for the built-in Apex Audio app, as a JSON object;
+          # Our provider keys for the built-in Lareton Audio app, as a JSON object;
           # a build secret, so it never lands in git or the build log
           APEX_AUDIO_APP_VARS: ${{ secrets.APEX_AUDIO_APP_VARS }}
         run: |

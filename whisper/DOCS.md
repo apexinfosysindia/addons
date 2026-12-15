@@ -1,15 +1,15 @@
-# ApexOS App: Whisper
+# Lareton App: Whisper
 
 ## Installation
 
 Follow these steps to get the app (formerly known as add-on) installed on your system:
 
-1. In ApexOS, go to **Settings** > **Apps** > **Install app**.
+1. In Lareton, go to **Settings** > **Apps** > **Install app**.
 2. Find the "Whisper" app and click it.
 3. Click on the "INSTALL" button.
 
 On x86-64, the app needs a CPU with x86-64-v2 (SSE4.2 and POPCNT, among
-others), which most CPUs made since about 2010 have. If ApexOS runs in a
+others), which most CPUs made since about 2010 have. If Lareton runs in a
 virtual machine, its CPU type has to pass these through: in Proxmox, a CPU type
 of `kvm64` hides them, so choose `host` (or `x86-64-v2-AES` or newer) instead.
 Otherwise the app stops at startup, and its log lists the missing features.
@@ -17,10 +17,10 @@ Otherwise the app stops at startup, and its log lists the missing features.
 ## How to use
 
 After this app is installed and running, it will be automatically discovered
-by the Wyoming integration in ApexOS. To finish the setup, open
-[the Wyoming setup shortcut](https://my.apexinfosys.in/redirect/config_flow_start/?domain=wyoming).
+by the Wyoming integration in Lareton. To finish the setup, open
+[the Wyoming setup shortcut](https://my.lareton.com/redirect/config_flow_start/?domain=wyoming).
 
-Alternatively, you can install the Wyoming integration manually: in ApexOS, go
+Alternatively, you can install the Wyoming integration manually: in Lareton, go
 to **Settings** > **Devices & services** > **Add integration** and choose
 "Wyoming Protocol".
 
@@ -230,8 +230,8 @@ Two tips for non-English use:
 
 ## Support
 
-Got questions or found a bug? Reach the ApexOS team at
-[support@apexinfosys.in](mailto:support@apexinfosys.in) or open an issue on
+Got questions or found a bug? Reach the Lareton team at
+[support@lareton.com](mailto:support@lareton.com) or open an issue on
 [GitHub](https://github.com/apexinfosysindia/addons/issues).
 
 [transformers]: https://huggingface.co/docs/transformers

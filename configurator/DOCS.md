@@ -1,10 +1,10 @@
-# ApexOS App: File editor
+# Lareton App: File editor
 
 ## Installation
 
 Follow these steps to get the app (formerly known as add-on) installed on your system:
 
-1. In ApexOS, go to **Settings** > **Apps** > **Install app**.
+1. In Lareton, go to **Settings** > **Apps** > **Install app**.
 2. Find the "File editor" app and click it.
 3. Click on the "INSTALL" button.
 
@@ -40,7 +40,7 @@ Set it to `true` to list directories first, `false` otherwise.
 ### Option: `enforce_basepath` (required)
 
 If set to `true`, access is limited to files within the `/apexos` directory
-(also known as the `/config` folder inside ApexOS itself).
+(also known as the `/config` folder inside Lareton itself).
 
 ### Option: `git` (required)
 
@@ -68,6 +68,6 @@ A list of filenames containing SSH private keys. These can be used to allow for 
 
 ## Support
 
-Got questions or found a bug? Reach the ApexOS team at
-[support@apexinfosys.in](mailto:support@apexinfosys.in) or open an issue on
+Got questions or found a bug? Reach the Lareton team at
+[support@lareton.com](mailto:support@lareton.com) or open an issue on
 [GitHub](https://github.com/apexinfosysindia/addons/issues).

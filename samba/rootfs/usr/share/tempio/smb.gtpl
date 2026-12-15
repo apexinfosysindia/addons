@@ -1,7 +1,7 @@
 [global]
    netbios name = {{ env "HOSTNAME" }}
    workgroup = {{ .workgroup }}
-   server string = Samba ApexOS
+   server string = Samba Lareton
    local master = {{ .local_master | ternary "yes" "no" }}
 
    security = user

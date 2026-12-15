@@ -1,4 +1,4 @@
-# ApexOS App: AirCast
+# Lareton App: AirCast
 
 AirPlay capabilities for your Chromecast players.
 

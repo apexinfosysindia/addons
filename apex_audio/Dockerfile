@@ -19,10 +19,10 @@ ARG BUILD_ARCH
 ARG BUILD_VERSION
 LABEL \
     io.apexos.type="addon" \
-    io.apexos.name="Apex Audio" \
+    io.apexos.name="Lareton Audio" \
     io.apexos.version="${BUILD_VERSION}" \
     io.apexos.arch="${BUILD_ARCH}" \
-    org.opencontainers.image.title="Apex Audio" \
+    org.opencontainers.image.title="Lareton Audio" \
     org.opencontainers.image.source="https://github.com/apexinfosysindia/addons" \
     org.opencontainers.image.licenses="Apache-2.0"
 

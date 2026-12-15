@@ -4,7 +4,7 @@ configuration:
     name: Logins
     description: >-
       A list of local users that will be created with username and password.
-      You don't need to do this because you can use ApexOS users too,
+      You don't need to do this because you can use Lareton users too,
       without any configuration. You can also specify
       `password_pre_hashed: true` to utilize a pre-hashed password from the
       output of the `pw` command (which is present inside the container).
@@ -28,17 +28,17 @@ configuration:
     name: Certificate File
     description: >-
       A file containing a certificate, including its chain. Place this file in
-      the ApexOS `ssl` folder.
+      the Lareton `ssl` folder.
   cafile:
     name: CA File
     description: >-
       A file containing a root certificate that signed the client certificate
       (only used if 'require_certificate' enabled). Place this file in the
-      ApexOS `ssl` folder.
+      Lareton `ssl` folder.
   keyfile:
     name: Private Key File
     description: >-
-      A file containing the private key. Place this file in the ApexOS
+      A file containing the private key. Place this file in the Lareton
       `ssl` folder.
   customize:
     name: Customize

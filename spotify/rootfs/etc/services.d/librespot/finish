@@ -1,6 +1,6 @@
 #!/command/with-contenv bashio
 # ==============================================================================
-# ApexOS Add-on: Spotify Connect
+# Lareton Add-on: Spotify Connect
 # Take down the S6 supervision tree when librespot fails
 # ==============================================================================
 if [[ "${1}" -ne 0 ]] && [[ "${1}" -ne 256 ]]; then

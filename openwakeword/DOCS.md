@@ -1,20 +1,20 @@
-# ApexOS App: openWakeWord
+# Lareton App: openWakeWord
 
 ## Installation
 
 Follow these steps to get the app (formerly known as add-on) installed on your system:
 
-1. In ApexOS, go to **Settings** > **Apps** > **Install app**.
+1. In Lareton, go to **Settings** > **Apps** > **Install app**.
 2. Find the "openWakeWord" app and click it.
 3. Click on the "INSTALL" button.
 
 ## How to use
 
 After this app is installed and running, it will be automatically discovered
-by the Wyoming integration in ApexOS. To finish the setup, open
-[the Wyoming setup shortcut](https://my.apexinfosys.in/redirect/config_flow_start/?domain=wyoming).
+by the Wyoming integration in Lareton. To finish the setup, open
+[the Wyoming setup shortcut](https://my.lareton.com/redirect/config_flow_start/?domain=wyoming).
 
-Alternatively, you can install the Wyoming integration manually: in ApexOS, go
+Alternatively, you can install the Wyoming integration manually: in Lareton, go
 to **Settings** > **Devices & services** > **Add integration** and choose
 "Wyoming Protocol".
 
@@ -42,6 +42,6 @@ After adding new models to `/share/openwakeword`, make sure to reload any Wyomin
 
 ## Support
 
-Got questions or found a bug? Reach the ApexOS team at
-[support@apexinfosys.in](mailto:support@apexinfosys.in) or open an issue on
+Got questions or found a bug? Reach the Lareton team at
+[support@lareton.com](mailto:support@lareton.com) or open an issue on
 [GitHub](https://github.com/apexinfosysindia/addons/issues).

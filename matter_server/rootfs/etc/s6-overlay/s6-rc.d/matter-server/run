@@ -200,7 +200,7 @@ fi
 
 bashio::log.info "Using '${primary_interface}' as primary network interface."
 
-# Send out discovery information to ApexOS Core
+# Send out discovery information to Lareton Core
 /etc/s6-overlay/scripts/matter-server-discovery &
 
 # shellcheck disable=SC2164

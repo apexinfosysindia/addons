@@ -1,7 +1,7 @@
 #!/usr/bin/with-contenv bashio
 # shellcheck shell=bash
 # ==============================================================================
-# Send OTBR discovery information to ApexOS Core
+# Send OTBR discovery information to Lareton Core
 # ==============================================================================
 declare config
 
@@ -14,7 +14,7 @@ config=$(bashio::var.json \
 
 # Send discovery info
 if bashio::discovery "otbr" "${config}" > /dev/null; then
-    bashio::log.info "Successfully sent discovery information to ApexOS Core."
+    bashio::log.info "Successfully sent discovery information to Lareton Core."
 else
-    bashio::log.error "Discovery message to ApexOS Core failed!"
+    bashio::log.error "Discovery message to Lareton Core failed!"
 fi

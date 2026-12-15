@@ -1,7 +1,7 @@
 #!/command/with-contenv bashio
 # shellcheck shell=bash
 # ==============================================================================
-# ApexOS Add-on: Plex Media Server
+# Lareton Add-on: Plex Media Server
 # Initializes all kinds of stuff on the first run of the Plex Media Server
 # ==============================================================================
 readonly prefs="/data/Plex Media Server/Preferences.xml"
@@ -57,7 +57,7 @@ EOF
 
     setPref "MachineIdentifier" "${serial}"
     setPref "ProcessedMachineIdentifier" "${clientId}"
-    setPref "FriendlyName" "ApexOS"
+    setPref "FriendlyName" "Lareton"
 
     mkdir -p "/share/transcode"
     setPref "TranscoderTempDirectory" "/share/transcode"

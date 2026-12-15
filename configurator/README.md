@@ -1,6 +1,6 @@
-# ApexOS App: File editor
+# Lareton App: File editor
 
-Browser-based configuration file editor for ApexOS.
+Browser-based configuration file editor for Lareton.
 
 ![Supports aarch64 Architecture][aarch64-shield] ![Supports amd64 Architecture][amd64-shield]
 
@@ -11,7 +11,7 @@ filesystem-browser and text-editor to modify files on the machine the File edito
 running on.
 
 It is powered by Ace editor, which supports syntax highlighting for various
-code/markup languages. YAML files (the default language for ApexOS
+code/markup languages. YAML files (the default language for Lareton
 configuration files) will be automatically checked for syntax errors while editing.
 
 ## Features
@@ -21,7 +21,7 @@ configuration files) will be automatically checked for syntax errors while editi
 - Stage, stash and commit changes in Git repositories, create and switch between
   branches, push to remotes, view diffs.
 - Lists with available entities, triggers, events, conditions and services.
-- Restart ApexOS directly with the click of a button. Reloading groups,
+- Restart Lareton directly with the click of a button. Reloading groups,
   automations, etc. can be done as well. An API password is required.
 - Direct links to documentation and icons.
 - Execute shell commands within the app container.

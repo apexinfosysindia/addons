@@ -1,7 +1,7 @@
 #!/command/with-contenv bashio
 # shellcheck shell=bash
 # ==============================================================================
-# ApexOS Add-on: Studio Code Server
+# Lareton Add-on: Studio Code Server
 # Runs the code-server
 # ==============================================================================
 declare -a options
@@ -21,10 +21,10 @@ options+=(--host 0.0.0.0)
 options+=(--disable-telemetry)
 options+=(--disable-update-check)
 
-# Disable code authentication, we use ApexOS authentication
+# Disable code authentication, we use Lareton authentication
 options+=(--auth none)
 
-# Export env variables expected by the bundled ApexOS config-helper
+# Export env variables expected by the bundled Lareton config-helper
 # extension (its API surface)
 export APEX_SERVER="http://supervisor/core"
 export APEX_TOKEN="${SUPERVISOR_TOKEN:-}"

@@ -58,7 +58,7 @@ export ZIGBEE2MQTT_CONFIG_FRONTEND_ENABLED='true'
 export ZIGBEE2MQTT_CONFIG_FRONTEND_PORT='8099'
 # NOTE: the *_HOMEASSISTANT_* variable names below are Zigbee2MQTT's own
 # configuration schema (its `homeassistant:` settings section) and must not be
-# renamed. The values, however, are ApexOS-specific: ApexOS core uses the MQTT
+# renamed. The values, however, are ApexOS-specific: Lareton core uses the MQTT
 # discovery prefix "apexos" (not the Zigbee2MQTT built-in default), so the
 # discovery and status topics are pinned to match it here.
 export ZIGBEE2MQTT_CONFIG_HOMEASSISTANT_ENABLED='true'

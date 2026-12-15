@@ -1,9 +1,9 @@
 ---
 version: 2.10.16-apexos.2
 slug: apex_audio
-name: Apex Audio
+name: Lareton Audio
 description: >-
-  The ApexOS music system: your music library and streaming services on every
+  The Lareton music system: your music library and streaming services on every
   speaker in the home.
 url: https://github.com/apexinfosysindia/addons/tree/main/apex_audio
 arch:
@@ -19,9 +19,9 @@ ingress: true
 ingress_port: 8094
 ingress_stream: true
 panel_icon: mdi:speaker-multiple
-panel_title: Apex Audio
+panel_title: Lareton Audio
 # apexos_api = Supervisor API (discovery announce, add-on detection);
-# apexos_core_api = core API (the ApexOS player and plugin providers).
+# apexos_core_api = core API (the Lareton player and plugin providers).
 apexos_api: true
 apexos_core_api: true
 discovery:

@@ -1,6 +1,6 @@
 #!/command/with-contenv bashio
 # ==============================================================================
-# ApexOS Add-on: Spotify Connect
+# Lareton Add-on: Spotify Connect
 # Runs librespot
 # ==============================================================================
 declare -a options
