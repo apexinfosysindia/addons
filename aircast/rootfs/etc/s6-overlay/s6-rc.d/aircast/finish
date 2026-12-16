@@ -1,7 +1,7 @@
 #!/command/with-contenv bashio
 # shellcheck shell=bash
 # ==============================================================================
-# ApexOS Add-on: AirCast
+# Lareton Add-on: AirCast
 # Take down the S6 supervision tree when the AirCast server fails
 # ==============================================================================
 exit_code_container=$(</run/s6-linux-init-container-results/exitcode)

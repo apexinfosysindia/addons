@@ -1,17 +1,17 @@
-# ApexOS App: Samba share
+# Lareton App: Samba share
 
 ## Installation
 
 Follow these steps to get the app (formerly known as add-on) installed on your system:
 
-1. In ApexOS, go to **Settings** > **Apps** > **Install app**.
+1. In Lareton, go to **Settings** > **Apps** > **Install app**.
 2. Find the "Samba share" app and click it.
 3. Click on the "INSTALL" button.
 
 ## How to use
 
 1. In the configuration section, set a username and password.
-   You can specify any username and password; these are not related in any way to the login credentials you use to log in to ApexOS or to log in to the computer with which you will use Samba share.
+   You can specify any username and password; these are not related in any way to the login credentials you use to log in to Lareton or to log in to the computer with which you will use Samba share.
 2. Review the enabled shares. Disable any you do not plan to use. Shares can be re-enabled later if needed.
 
 ## Connection
@@ -25,9 +25,9 @@ This app exposes the following directories over smb (samba):
 | `local_apps`  | This is for your local apps.                                   |
 | `app_configs` | This is for the configuration files of your apps.              |
 | `backup`      | This is for your backups.                                      |
-| `config`      | This is for your ApexOS configuration.                         |
+| `config`      | This is for your Lareton configuration.                         |
 | `media`       | This is for local media files.                                 |
-| `share`       | This is for your data that is shared between apps and ApexOS.  |
+| `share`       | This is for your data that is shared between apps and Lareton.  |
 | `ssl`         | This is for your SSL certificates.                             |
 
 The `local_apps` and `app_configs` shares were previously named `addons` and
@@ -148,6 +148,6 @@ Defaults to `default`.
 
 ## Support
 
-Got questions or found a bug? Reach the ApexOS team at
-[support@apexinfosys.in](mailto:support@apexinfosys.in) or open an issue on
+Got questions or found a bug? Reach the Lareton team at
+[support@lareton.com](mailto:support@lareton.com) or open an issue on
 [GitHub](https://github.com/apexinfosysindia/addons/issues).

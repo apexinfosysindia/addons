@@ -2,7 +2,7 @@
 # vim: ft=bash
 # shellcheck shell=bash
 # ==============================================================================
-# Send matter discovery information to ApexOS Core
+# Send matter discovery information to Lareton Core
 # ==============================================================================
 declare ha_config
 
@@ -14,7 +14,7 @@ ha_config=$(\
 )
 
 if bashio::discovery "matter" "${ha_config}" > /dev/null; then
-    bashio::log.info "Successfully send discovery information to ApexOS Core."
+    bashio::log.info "Successfully send discovery information to Lareton Core."
 else
-    bashio::log.error "Discovery message to ApexOS Core failed!"
+    bashio::log.error "Discovery message to Lareton Core failed!"
 fi

@@ -1,6 +1,6 @@
-# ApexOS App: Mosquitto broker
+# Lareton App: Mosquitto broker
 
-MQTT broker for ApexOS.
+MQTT broker for Lareton.
 
 ![Supports aarch64 Architecture][aarch64-shield] ![Supports amd64 Architecture][amd64-shield]
 

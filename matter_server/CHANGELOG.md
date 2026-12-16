@@ -21,14 +21,14 @@
   matched the add-on linter were removed from the config (`host_ipc`,
   `stage`); no behaviour change.
 - The image build now needs the Matter Server 1.5.5 base mirrored in the
-  ApexOS registry first (handled by the publish workflow).
+  Lareton registry first (handled by the publish workflow).
 
 ## 9.1.0
 
-- Initial ApexOS port of the Matter Server add-on (upstream 9.1.0).
-- Supervisor wire tokens moved to the ApexOS names (`apexos_api`); upstream
-  minimum-Core-version pin dropped (any ApexOS 2.x Core satisfies it).
-- `tempio` and `bashio` build artifacts are fetched from the ApexOS org
+- Initial Lareton port of the Matter Server add-on (upstream 9.1.0).
+- Supervisor wire tokens moved to the Lareton names (`apexos_api`); upstream
+  minimum-Core-version pin dropped (any Lareton 2.x Core satisfies it).
+- `tempio` and `bashio` build artifacts are fetched from the Lareton org
   mirrors instead of the upstream orgs.
 - Matter fabric identity (vendor ID 4939, fabric ID 2) is kept from upstream
   so existing commissioned devices keep working; changing it would force

@@ -1,10 +1,10 @@
-# ApexOS App: Spotify Connect
+# Lareton App: Spotify Connect
 
-The Spotify Connect app allows you to use your device, running ApexOS,
+The Spotify Connect app allows you to use your device, running Lareton,
 to play your Spotify music. This app uses the Spotify Connect protocol,
 which makes it a device that can be controlled by all the official clients.
 
-For example, running ApexOS on a Raspberry Pi with this app installed will
+For example, running Lareton on a Raspberry Pi with this app installed will
 allow you to play your Spotify music on the Pi. So all you'll have to do is
 hook up your sound system to the Pi and start booming!
 
@@ -12,7 +12,7 @@ hook up your sound system to the Pi and start booming!
 
 Follow these steps to get the app (formerly known as add-on) installed on your system:
 
-1. In ApexOS, go to **Settings** > **Apps** > **Install app**.
+1. In Lareton, go to **Settings** > **Apps** > **Install app**.
 2. Find the "Spotify Connect" app and click it.
 3. Click on the "INSTALL" button.
 4. Select your audio output device and hit `Save` on that as well.
@@ -28,7 +28,7 @@ Example app configuration:
 
 ```yaml
 log_level: info
-name: ApexOS
+name: Lareton
 bitrate: 320
 initial_volume: 50
 autoplay: true
@@ -93,6 +93,6 @@ new one.
 
 ## Support
 
-Got questions or found a bug? Reach the ApexOS team at
-[support@apexinfosys.in](mailto:support@apexinfosys.in) or open an issue on
+Got questions or found a bug? Reach the Lareton team at
+[support@lareton.com](mailto:support@lareton.com) or open an issue on
 [GitHub](https://github.com/apexinfosysindia/addons/issues).

@@ -16,7 +16,7 @@ Tracks upstream 2.5.6 (covers 2.5.4 to 2.5.6).
   Tamil, Ukrainian (lada, medium) and Uzbek, plus updated files for many
   others.
 - uv updated to 0.13.13; the s6 user bundle moves to `user-bundles.d` and
-  the app builds on the ApexOS Debian base image trixie-2026.11.0.
+  the app builds on the Lareton Debian base image trixie-2026.11.0.
 
 ## 2.5.2
 
@@ -53,6 +53,6 @@ Tracks upstream 2.5.2 (covers 2.3.2 to 2.5.2).
 
 ## 2.3.1
 
-- Initial ApexOS port of the Piper add-on (upstream 2.3.1).
-- Builds locally from the ApexOS Debian base image.
-- Wyoming discovery announces to ApexOS core.
+- Initial Lareton port of the Piper add-on (upstream 2.3.1).
+- Builds locally from the Lareton Debian base image.
+- Wyoming discovery announces to Lareton core.

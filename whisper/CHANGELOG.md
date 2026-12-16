@@ -23,7 +23,7 @@ Tracks upstream 3.9.0 (covers 3.6.0 to 3.9.0).
 - Downloaded models (including sherpa models and model blobs) are left out
   of backups and downloaded again when needed.
 - The s6 user bundle moves to `user-bundles.d`; the app builds on the
-  ApexOS Debian base image trixie-2026.11.0.
+  Lareton Debian base image trixie-2026.11.0.
 
 ## 3.5.3
 
@@ -43,6 +43,6 @@ Tracks upstream 3.5.3 (covers 3.5.1 to 3.5.3).
 
 ## 3.5.0
 
-- Initial ApexOS port of the Whisper add-on (upstream 3.5.0).
-- Builds locally from the ApexOS Debian base image.
-- Wyoming discovery announces to ApexOS core.
+- Initial Lareton port of the Whisper add-on (upstream 3.5.0).
+- Builds locally from the Lareton Debian base image.
+- Wyoming discovery announces to Lareton core.

@@ -3,7 +3,7 @@ version: 0.19.0
 slug: spotify
 image: registry.apexinfosys.in/apexos/{arch}-addon-spotify
 name: Spotify Connect
-description: Play Spotify music on your ApexOS device
+description: Play Spotify music on your Lareton device
 url: https://github.com/apexinfosysindia/addons/tree/main/spotify
 arch:
   - aarch64
@@ -12,7 +12,7 @@ host_network: true
 audio: true
 init: false
 options:
-  name: ApexOS
+  name: Lareton
   bitrate: 160
   initial_volume: 50
   autoplay: true

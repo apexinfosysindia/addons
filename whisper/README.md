@@ -1,8 +1,8 @@
-# ApexOS App: Whisper
+# Lareton App: Whisper
 
 ![Supports aarch64 Architecture][aarch64-shield] ![Supports amd64 Architecture][amd64-shield]
 
-ApexOS app (formerly known as add-on) that uses multiple speech-to-text backends:
+Lareton app (formerly known as add-on) that uses multiple speech-to-text backends:
 
 - [faster-whisper](https://github.com/guillaumekln/faster-whisper/)
 - [HuggingFace transformers](https://huggingface.co/docs/transformers/index)

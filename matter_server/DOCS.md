@@ -1,18 +1,18 @@
-# ApexOS App: Matter Server
+# Lareton App: Matter Server
 
 ## Installation
 
 Follow these steps to get the app (formerly known as add-on) installed on
 your system:
 
-1. In ApexOS, go to **Settings** > **Apps** > **Install app**.
+1. In Lareton, go to **Settings** > **Apps** > **Install app**.
 2. Find the "Matter Server" app and click it.
 3. Click on the "INSTALL" button.
 
 ## How to use
 
-Start the Matter Server app to make the WebSocket available to ApexOS
-Core. The Matter integration in ApexOS Core discovers the server
+Start the Matter Server app to make the WebSocket available to Lareton
+Core. The Matter integration in Lareton Core discovers the server
 automatically and connects to it.
 
 ### Access WebSocket interface externally (advanced)
@@ -52,8 +52,8 @@ App configuration:
 | beta                   | Install the latest `matter-server` from npm on startup instead of the bundled version. On failure a warning is logged and the bundled version is started.                                                                                                                                                                                |
 | enable_test_net_dcl    | Enable test-net DCL for PAA root certificates, OTA updates and other device information.                                                                                                                                                                                                                                                 |
 | time_sync              | Whether the Matter Server pushes the current time to Matter devices: `auto` (default; on only when the host clock is NTP synchronized), `on` (always; warns if NTP is not synchronized), or `off`.                                                                                                                                       |
-| default_fabric_label   | Pin the fabric label (shown on Matter devices, max 32 characters) to this value. By default the ApexOS home name is used. This is useful if the Matter Server is used from multiple ApexOS instances, which otherwise each keep pushing their own home name as the label. When set, changing the label via the WebSocket API is blocked. |
-| ble_proxy              | Expose the BLE proxy endpoint so the ApexOS Matter integration can drive BLE commissioning through the ApexOS bluetooth stack. Mutually exclusive with `bluetooth_adapter_id`.                                                                                                                                                           |
+| default_fabric_label   | Pin the fabric label (shown on Matter devices, max 32 characters) to this value. By default the Lareton home name is used. This is useful if the Matter Server is used from multiple Lareton instances, which otherwise each keep pushing their own home name as the label. When set, changing the label via the WebSocket API is blocked. |
+| ble_proxy              | Expose the BLE proxy endpoint so the Lareton Matter integration can drive BLE commissioning through the Lareton bluetooth stack. Mutually exclusive with `bluetooth_adapter_id`.                                                                                                                                                           |
 | bluetooth_adapter_id   | **Deprecated** — use `ble_proxy` instead. Set BlueZ Bluetooth Controller ID (for local commissioning). Still works for now.                                                                                                                                                                                                              |
 | matter_server_args     | Extra command-line arguments passed to the Matter Server at startup (advanced).                                                                                                                                                                                                                                                          |
 | matter_server_env_vars | Extra environment variables exported before the server starts. Use `KEY=VALUE` entries.                                                                                                                                                                                                                                                  |
@@ -69,8 +69,8 @@ matter_server_env_vars:
 
 ## Support
 
-Got questions or found a bug? Reach the ApexOS team at
-[support@apexinfosys.in](mailto:support@apexinfosys.in) or open an issue on
+Got questions or found a bug? Reach the Lareton team at
+[support@lareton.com](mailto:support@lareton.com) or open an issue on
 [GitHub](https://github.com/apexinfosysindia/addons/issues).
 
 [matter_server_repo]: https://github.com/matter-js/matterjs-server

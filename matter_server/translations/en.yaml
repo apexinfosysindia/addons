@@ -27,29 +27,29 @@ configuration:
     name: Default Fabric Label
     description: >-
       Pin the fabric label (shown on Matter devices for this controller, max
-      32 characters) to this value. By default the ApexOS home name is
-      used. This is useful if the Matter Server is used from multiple ApexOS
+      32 characters) to this value. By default the Lareton home name is
+      used. This is useful if the Matter Server is used from multiple Lareton
       instances, which otherwise each keep pushing their own home
       name as the label. When set, changing the label via the WebSocket API is
       blocked.
   bluetooth_adapter_id:
     name: Bluetooth Adapter ID (deprecated)
     description: >-
-      DEPRECATED: Use the "Enable BLE proxy" option instead, which lets ApexOS
+      DEPRECATED: Use the "Enable BLE proxy" option instead, which lets Lareton
       drive BLE commissioning through its own Bluetooth stack
       (including ESPHome BLE proxies). This option still works for now.
       BlueZ Bluetooth Adapter Controller ID used by the Matter Server. This is
       required if local commissioning via Bluetooth is used. Note: Using the
-      ApexOS companion app commissioning method is recommended as it is
+      Lareton companion app commissioning method is recommended as it is
       better tested and allows to commission directly in proximity of the
       device itself.
   ble_proxy:
     name: Enable BLE proxy
     description: >-
-      Expose the Matter Server's BLE proxy endpoint so the ApexOS
-      Matter integration can drive BLE commissioning through the ApexOS
+      Expose the Matter Server's BLE proxy endpoint so the Lareton
+      Matter integration can drive BLE commissioning through the Lareton
       bluetooth stack (including ESPHome BLE proxies). Requires a recent
-      ApexOS Core version with BLE proxy support in the Matter
+      Lareton Core version with BLE proxy support in the Matter
       integration. Mutually exclusive with
       "Bluetooth Adapter ID" — the local adapter option is ignored with a
       warning when this is on.

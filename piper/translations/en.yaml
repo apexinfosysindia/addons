@@ -60,7 +60,7 @@ configuration:
     name: Update voices
     description: >-
       Download the list of new voices automatically every time the app
-      starts.  You must also reload the Wyoming integration for Piper in ApexOS
+      starts.  You must also reload the Wyoming integration for Piper in Lareton
       to see new voices.
   debug_logging:
     name: Debug logging

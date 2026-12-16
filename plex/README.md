@@ -1,4 +1,4 @@
-# ApexOS App: Plex Media Server
+# Lareton App: Plex Media Server
 
 Recorded media, live TV, online news, and podcasts ready to stream.
 

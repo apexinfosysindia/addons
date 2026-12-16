@@ -27,7 +27,7 @@ import fs from "node:fs";
 import path from "node:path";
 import zlib from "node:zlib";
 
-const NEW_BRAND = "ApexOS";
+const NEW_BRAND = "Lareton";
 // Case-sensitive display forms. Lowercase `homeassistant`/`home assistant`
 // intentionally absent (settings key / not present as a display form).
 const DISPLAY_FORMS = ["Home Assistant", "Homeassistant", "HomeAssistant"];

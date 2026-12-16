@@ -1,7 +1,7 @@
 #!/usr/bin/with-contenv bashio
 # shellcheck shell=bash
 # ==============================================================================
-# ApexOS App: Base Images
+# Lareton App: Base Images
 # Displays a simple app banner on startup
 # ==============================================================================
 if bashio::supervisor.ping; then
@@ -24,8 +24,8 @@ if bashio::supervisor.ping; then
 
     bashio::log.blue " System: $(bashio::info.operating_system)" \
         " ($(bashio::info.arch) / $(bashio::info.machine))"
-    bashio::log.blue " ApexOS Core: $(bashio::info.apexos)"
-    bashio::log.blue " ApexOS Supervisor: $(bashio::info.supervisor)"
+    bashio::log.blue " Lareton Core: $(bashio::info.apexos)"
+    bashio::log.blue " Lareton Supervisor: $(bashio::info.supervisor)"
 
     bashio::log.blue \
         '-----------------------------------------------------------'

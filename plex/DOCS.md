@@ -1,4 +1,4 @@
-# ApexOS App: Plex Media Server
+# Lareton App: Plex Media Server
 
 The plex app brings your favorite media together in one place, making it
 beautiful and easy to enjoy. The Plex Media Server provided by this app,
@@ -9,7 +9,7 @@ and streams them to all of your devices.
 
 Follow these steps to get the app (formerly known as add-on) installed on your system:
 
-1. In ApexOS, go to **Settings** > **Apps** > **Install app**.
+1. In Lareton, go to **Settings** > **Apps** > **Install app**.
 2. Find the "Plex Media Server" app and click it.
 3. Click on the "INSTALL" button.
 4. Surf to <https://www.plex.tv/claim> and get your claim token.
@@ -99,9 +99,9 @@ http://apexos.local:32400,http://192.168.1.88:32400,http://mydomain.duckdns.org:
   and is probably not able to stream your media; therefore it is not
   recommended using this app on such a device.
 - This app cannot add/mount any additional USB or other devices for you.
-  This is an ApexOS limitation. In case you'd like to use extra devices,
+  This is a Lareton limitation. In case you'd like to use extra devices,
   you'll have to modify the host system yourself; this is not supported by
-  the ApexOS team.
+  the Lareton team.
 - A Plex Pass gives you exclusive access to new features, which are
   available through a Beta version channel of the media server. At this
   time, running this "Beta" version, is not supported by this app.
@@ -109,6 +109,6 @@ http://apexos.local:32400,http://192.168.1.88:32400,http://mydomain.duckdns.org:
 
 ## Support
 
-Got questions or found a bug? Reach the ApexOS team at
-[support@apexinfosys.in](mailto:support@apexinfosys.in) or open an issue on
+Got questions or found a bug? Reach the Lareton team at
+[support@lareton.com](mailto:support@lareton.com) or open an issue on
 [GitHub](https://github.com/apexinfosysindia/addons/issues).

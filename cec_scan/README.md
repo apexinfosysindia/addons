@@ -1,4 +1,4 @@
-# ApexOS App: CEC Scanner
+# Lareton App: CEC Scanner
 
 Scan & discover HDMI CEC devices and their addresses.
 

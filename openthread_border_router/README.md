@@ -1,8 +1,8 @@
-# ApexOS App: OpenThread Border Router
+# Lareton App: OpenThread Border Router
 
 OpenThread Border Router app (formerly known as add-on). The app uses the
 upstream OpenThread Border Router implementation and wraps it as an app for
-ApexOS.
+Lareton.
 
 **NOTE:** This requires a supported 802.15.4 capable radio flashed with
 OpenThread RCP firmware.
@@ -12,7 +12,7 @@ OpenThread RCP firmware.
 
 ## About
 
-This app allows you to form or join a Thread network and make ApexOS
+This app allows you to form or join a Thread network and make Lareton
 a Thread Border Router.
 
 [aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg

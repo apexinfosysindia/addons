@@ -2,7 +2,7 @@
 # vim: ft=bash
 # shellcheck shell=bash
 # ==============================================================================
-# Sends discovery information to ApexOS.
+# Sends discovery information to Lareton.
 # ==============================================================================
 declare config
 
@@ -19,7 +19,7 @@ config=$(\
 )
 
 if bashio::discovery "wyoming" "${config}" > /dev/null; then
-    bashio::log.info "Successfully sent discovery information to ApexOS."
+    bashio::log.info "Successfully sent discovery information to Lareton."
 else
-    bashio::log.error "Discovery message to ApexOS failed!"
+    bashio::log.error "Discovery message to Lareton failed!"
 fi

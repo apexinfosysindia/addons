@@ -1,10 +1,10 @@
-# ApexOS App: Mosquitto broker
+# Lareton App: Mosquitto broker
 
 ## Installation
 
 Follow these steps to get the app (formerly known as add-on) installed on your system:
 
-1. In ApexOS, go to **Settings** > **Apps** > **Install app**.
+1. In Lareton, go to **Settings** > **Apps** > **Install app**.
 2. Find the "Mosquitto broker" app and click it.
 3. Click on the "INSTALL" button.
 
@@ -16,19 +16,19 @@ The app has a couple of options available. To get the app running:
 2. Have some patience and wait a couple of minutes.
 3. Check the app log output to see the result.
 
-Create a new user for MQTT via your ApexOS frontend **Settings** > **People** > **Users** , (i.e. not on Mosquitto's **Configuration** tab).
+Create a new user for MQTT via your Lareton frontend **Settings** > **People** > **Users** , (i.e. not on Mosquitto's **Configuration** tab).
 Notes:
 
 1. This name cannot be `apexos` or `addons`, those are reserved usernames.
-2. If you do not see the option to create a new user, ensure that **Advanced Mode** is enabled in your ApexOS profile.
+2. If you do not see the option to create a new user, ensure that **Advanced Mode** is enabled in your Lareton profile.
 
 To use the Mosquitto as a broker, go to the integration page and install the configuration with one click:
 
-1. Navigate in your ApexOS frontend to **Settings** > **Devices & Services** > **Integrations**.
+1. Navigate in your Lareton frontend to **Settings** > **Devices & Services** > **Integrations**.
 2. MQTT should appear as a discovered integration at the top of the page
 3. Select it and check the box to enable MQTT discovery if desired, and hit submit.
 
-If you have old MQTT settings available, remove this old integration and restart ApexOS to see the new one.
+If you have old MQTT settings available, remove this old integration and restart Lareton to see the new one.
 
 ## Configuration
 
@@ -48,7 +48,7 @@ require_certificate: false
 
 ### Option: `logins` (optional)
 
-A list of local users that will be created with username and password. You don’t need to do this because you can use ApexOS users too, without any configuration. If a local user is specifically desired:
+A list of local users that will be created with username and password. You don’t need to do this because you can use Lareton users too, without any configuration. If a local user is specifically desired:
 
 ```yaml
 logins:
@@ -104,11 +104,11 @@ The folder to read the additional configuration files (`*.conf`) from.
 
 ### Option: `cafile` (optional)
 
-A file containing a root certificate. Place this file in the ApexOS `ssl` folder.
+A file containing a root certificate. Place this file in the Lareton `ssl` folder.
 
 ### Option: `certfile`
 
-A file containing a certificate, including its chain. Place this file in the ApexOS `ssl` folder.
+A file containing a certificate, including its chain. Place this file in the Lareton `ssl` folder.
 
 **Note on `certfile` and `keyfile`**
 - If `certfile` and `keyfile` are _not_ provided
@@ -120,7 +120,7 @@ A file containing a certificate, including its chain. Place this file in the Ape
 
 ### Option: `keyfile`
 
-A file containing the private key. Place this file in the ApexOS `ssl` folder.
+A file containing the private key. Place this file in the Lareton `ssl` folder.
 
 **Note on `certfile` and `keyfile`**
 - If `certfile` and `keyfile` are _not_ provided
@@ -145,9 +145,9 @@ If set to `true`:
 
 If set to `true` turns on debug logging for mosquitto and its auth plugin. This an help when tracking down an issue however running with this long term is not recommended as sensitive information will be logged.
 
-## ApexOS user management
+## Lareton user management
 
-This app is attached to the ApexOS user system, so MQTT clients can make use of these credentials. Local users may also still be set independently within the configuration options for the app. For the internal ApexOS ecosystem, we register `apexos` and `addons`, so these may not be used as user names.
+This app is attached to the Lareton user system, so MQTT clients can make use of these credentials. Local users may also still be set independently within the configuration options for the app. For the internal Lareton ecosystem, we register `apexos` and `addons`, so these may not be used as user names.
 
 ## Disable listening on insecure (1883/1884) ports
 
@@ -164,7 +164,7 @@ See the following links for more information:
 
 Add the following configuration to enable **unrestricted** access to all topics for `[YOUR_MQTT_USER]`.
 
-**Note:** ApexOS expects the users `apexos` and `addons` to have unrestricted readwrite access to all topics. If you choose to enable ACLs, you should grant this access to these users as demonstrated below. Otherwise you will run into issues.
+**Note:** Lareton expects the users `apexos` and `addons` to have unrestricted readwrite access to all topics. If you choose to enable ACLs, you should grant this access to these users as demonstrated below. Otherwise you will run into issues.
 
 1. Enable the customize flag
 
@@ -197,8 +197,8 @@ The `/share` folder can be accessed over the network via the Samba share app.
 
 ## Support
 
-Got questions or found a bug? Reach the ApexOS team at
-[support@apexinfosys.in](mailto:support@apexinfosys.in) or open an issue on
+Got questions or found a bug? Reach the Lareton team at
+[support@lareton.com](mailto:support@lareton.com) or open an issue on
 [GitHub](https://github.com/apexinfosysindia/addons/issues).
 
 [mosquitto]: https://mosquitto.org/

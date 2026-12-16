@@ -96,7 +96,7 @@ source $ZSH/oh-my-zsh.sh
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 alias reset-settings="cp /root/.code-server/settings.json /data/vscode/User/settings.json && echo 'Setting restored!'"
 
-# ApexOS CLI
+# Lareton CLI
 source <(apex completion zsh) && compdef _apex apex
 
 # Show motd on start

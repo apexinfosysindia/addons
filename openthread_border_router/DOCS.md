@@ -1,10 +1,10 @@
-# ApexOS App: OpenThread Border Router
+# Lareton App: OpenThread Border Router
 
 ## Installation
 
 Follow these steps to get the app (formerly known as add-on) installed on your system:
 
-1. In ApexOS, go to **Settings** > **Apps** > **Install app**.
+1. In Lareton, go to **Settings** > **Apps** > **Install app**.
 2. Find the **OpenThread Border Router** app and select it.
 3. Select the **Install** button.
 
@@ -29,9 +29,9 @@ Once the firmware is loaded follow the following steps:
 
 ### OpenThread Border Router
 
-This app makes your ApexOS installation an OpenThread Border Router
+This app makes your Lareton installation an OpenThread Border Router
 (OTBR). The border router can be used to commission Matter devices which connect
-through Thread. ApexOS Core will automatically detect this app and
+through Thread. Lareton Core will automatically detect this app and
 create a new integration named "Open Thread Border Router", and the OTBR will
 get configured automatically. The Thread
 integration allows to inspect the network configuration.
@@ -81,8 +81,8 @@ App configuration:
 
 ## Support
 
-Got questions or found a bug? Reach the ApexOS team at
-[support@apexinfosys.in](mailto:support@apexinfosys.in) or open an issue on
+Got questions or found a bug? Reach the Lareton team at
+[support@lareton.com](mailto:support@lareton.com) or open an issue on
 [GitHub](https://github.com/apexinfosysindia/addons/issues).
 
 [openthread-platforms]: https://openthread.io/platforms

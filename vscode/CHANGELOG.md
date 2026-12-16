@@ -22,11 +22,11 @@ Tracks upstream 7.2.0 (covers 7.0.0 to 7.2.0).
   `addons` and `all_addon_configs`; they stay at `/addons` and
   `/addon_configs` inside the editor.
 - The s6 user bundle moves to `user-bundles.d`; the app builds on the
-  ApexOS Debian base image trixie-2026.11.0.
+  Lareton Debian base image trixie-2026.11.0.
 
 ## 6.1.2
 
-- ApexOS Config Helper 2.2.3: language client now uses
+- Lareton Config Helper 2.2.3: language client now uses
   `@apexinfosysindia/js-websocket` 9.6.3, and the legacy compatibility
   bridge (pre-fork environment fallbacks, settings section, secret
   migration) has been removed. The add-on already provides the native
@@ -35,12 +35,12 @@ Tracks upstream 7.2.0 (covers 7.0.0 to 7.2.0).
 
 ## 6.1.1
 
-- ApexOS Config Helper 2.2.1: connect prompts, URL validation messages
+- Lareton Config Helper 2.2.1: connect prompts, URL validation messages
   and schema hover examples now show the native web port (1702).
 
 ## 6.1.0
 
-- The YAML editing extension is now ApexOS Config Helper (built from the
+- The YAML editing extension is now Lareton Config Helper (built from the
   org `config-helper` repository, installed from its release asset):
   `apexos` language id and editor settings, native `APEX_SERVER`/
   `APEX_TOKEN` environment (legacy names still honored by the extension),
@@ -49,9 +49,9 @@ Tracks upstream 7.2.0 (covers 7.0.0 to 7.2.0).
 
 ## 6.0.1
 
-- Initial ApexOS port of the Studio Code Server add-on (upstream 6.0.1,
+- Initial Lareton port of the Studio Code Server add-on (upstream 6.0.1,
   bundling code-server 4.107.0).
-- The CLI inside the terminal is now the ApexOS `apex` CLI.
+- The CLI inside the terminal is now the Lareton `apex` CLI.
 - The old configuration location convenience symlink is now `/apexos`
   (pointing at `/config`).
-- Builds locally from the ApexOS Debian base image.
+- Builds locally from the Lareton Debian base image.

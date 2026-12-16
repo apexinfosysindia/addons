@@ -25,7 +25,7 @@ bashio::config.require "enabled_shares" "Samba is a tool for sharing folders. St
 
 # Migrate stored enabled_shares values: normalize to lower case and rename the
 # legacy `addons`/`addon_configs` share names to `local_apps`/`app_configs` to
-# match the ApexOS app terminology. Values have always been treated
+# match the Lareton app terminology. Values have always been treated
 # case-insensitively at runtime; persisting the canonical, renamed form keeps
 # the stored configuration current and prepares for a future release that can
 # drop the legacy names from the schema. The `addons` and `addon_configs`

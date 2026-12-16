@@ -125,7 +125,7 @@ if [[ "$(bashio::config 'backend')" == 'omnivoice' ]]; then
     install_omnivoice || true
 fi
 
-# Report what /data holds. On ApexOS it cannot be browsed without a
+# Report what /data holds. On Lareton it cannot be browsed without a
 # host shell, so the log is the only place this is visible.
 if bashio::var.true "${packs_selected}"; then
     bashio::log.info "Pack cache: $(du -sh "${UV_CACHE_DIR}" | cut -f1) in ${UV_CACHE_DIR}"

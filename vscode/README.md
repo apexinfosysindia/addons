@@ -1,7 +1,7 @@
-# ApexOS App: Studio Code Server
+# Lareton App: Studio Code Server
 
 Fully featured Visual Studio Code (VSCode) experience integrated in the
-ApexOS frontend.
+Lareton frontend.
 
 ![Supports aarch64 Architecture][aarch64-shield] ![Supports amd64 Architecture][amd64-shield]
 
@@ -10,8 +10,8 @@ ApexOS frontend.
 This app (formerly known as add-on) runs
 [code-server](https://github.com/coder/code-server), which gives you a
 Visual Studio Code experience straight from the browser. It allows you to
-edit your ApexOS configuration directly from your web browser, directly
-from within the ApexOS frontend.
+edit your Lareton configuration directly from your web browser, directly
+from within the Lareton frontend.
 
 The app comes with YAML, ESPHome, MDI icons and configuration
 auto-completion extensions pre-installed and pre-configured right out of

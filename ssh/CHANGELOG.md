@@ -12,17 +12,17 @@
   `addon_configs`, following the renamed folder mappings.
 - Install steps in the docs shortened (the add-on is no longer advanced-mode
   only).
-- Builds on the ApexOS base image 3.24-2026.08.0 (Alpine 3.24).
+- Builds on the Lareton base image 3.24-2026.08.0 (Alpine 3.24).
 - Tracks upstream 10.6.0 (covers 10.4.0 and 10.5.0). The upstream CLI release
-  bump does not apply: the ApexOS CLI is copied from its own image.
+  bump does not apply: the Lareton CLI is copied from its own image.
 
 ## 10.3.0
 
-- Initial ApexOS port of the Terminal & SSH add-on (upstream 10.3.0).
-- Bundles the ApexOS CLI (`apex`) copied from the ApexOS CLI container image
+- Initial Lareton port of the Terminal & SSH add-on (upstream 10.3.0).
+- Bundles the Lareton CLI (`apex`) copied from the Lareton CLI container image
   (multi-stage build) instead of downloading the upstream CLI release binary.
 - Configuration directory is mounted at `/apexos`
   (with `/config` compatibility symlink).
 - Web terminal tmux session renamed to `apexos`; the deprecated legacy CLI
   wrapper script was dropped.
-- Builds locally from the ApexOS base image.
+- Builds locally from the Lareton base image.

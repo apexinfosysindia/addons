@@ -17,7 +17,7 @@ if [ "$(uname -m)" == "x86_64" ]; then
         fi
     done
     if [ "${#missing_flags[@]}" -gt 0 ]; then
-        bashio::exit.nok "Your CPU does not support x86-64-v2, which Whisper requires (missing: ${missing_flags[*]}). If ApexOS runs in a virtual machine, change its CPU type to 'host' (in Proxmox: Hardware > Processors > Type)."
+        bashio::exit.nok "Your CPU does not support x86-64-v2, which Whisper requires (missing: ${missing_flags[*]}). If Lareton runs in a virtual machine, change its CPU type to 'host' (in Proxmox: Hardware > Processors > Type)."
     fi
 
     if ! grep -qw 'avx' /proc/cpuinfo; then

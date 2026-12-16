@@ -31,7 +31,7 @@
 
 /**
  * This header file defines the OpenThread core configuration options for
- * ApexOS with POSIX platform.
+ * Lareton with POSIX platform.
  */
 
 /**

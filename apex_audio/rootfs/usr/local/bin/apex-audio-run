@@ -1,5 +1,5 @@
 #!/bin/sh
-# Start the Apex Audio server inside ApexOS.
+# Start the Lareton Audio server inside Lareton.
 # Options come from /data/options.json (written by the Supervisor).
 # Provider keys: ours from the image, overridden key-by-key by the user's own
 # /config/app_vars.json (the app_config map), passed via MASS_APP_VARS_FILE.

@@ -1,12 +1,12 @@
 #!/command/with-contenv bashio
 # shellcheck shell=bash
 # ==============================================================================
-# ApexOS Add-on: AirCast
+# Lareton Add-on: AirCast
 # Checks latency settings before starting the AirCast server
 # ==============================================================================
 declare latency
 
-# Migrate app data from the ApexOS config folder,
+# Migrate app data from the Lareton config folder,
 # to the app configuration folder.
 if ! bashio::fs.file_exists '/config/aircast.xml' \
     && bashio::fs.file_exists '/apexos/aircast.xml'; then

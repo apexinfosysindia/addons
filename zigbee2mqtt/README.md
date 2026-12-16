@@ -1,4 +1,4 @@
-# ApexOS App: Zigbee2MQTT
+# Lareton App: Zigbee2MQTT
 
 Use your Zigbee devices without the vendor's bridge or gateway.
 
